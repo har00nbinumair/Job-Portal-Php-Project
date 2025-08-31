@@ -1,0 +1,18 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment/config files (if any exist)
+config.php
+.env
+
+# Ignore vendor (if you install PHPMailer via Composer)
+vendor/
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+
+# Ignore logs and cache
+*.log
+.cache/
